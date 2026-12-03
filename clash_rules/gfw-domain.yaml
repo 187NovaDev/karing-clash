@@ -52,7 +52,6 @@ payload:
   - DOMAIN,apkmirror.disqus.com
   - DOMAIN,apl-hamivideo.cdn.hinet.net
   - DOMAIN,apple-tv-plus-press.apple.com
-  - DOMAIN,apple.com.akadns.net
   - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net
   - DOMAIN,appleworldwidedeveloper.sc.omtrdc.net
   - DOMAIN,apps5.oingo.com
@@ -127,7 +126,6 @@ payload:
   - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,cloudsync-prod.s3.amazonaws.com
   - DOMAIN,cn.widevine.com
-  - DOMAIN,configuration-lb.ls-apple.com.akadns.net
   - DOMAIN,connectivitycheck.gstatic.com
   - DOMAIN,content.jwplatform.com
   - DOMAIN,copilot-proxy.githubusercontent.com
@@ -501,7 +499,6 @@ payload:
   - DOMAIN,pubg1.battleye.com
   - DOMAIN,public-us-pingsx.api.clonoth.com
   - DOMAIN,publicca.googleapis.com
-  - DOMAIN,push-apple.com.akadns.net
   - DOMAIN,pvr-hamivideo.cdn.hinet.net
   - DOMAIN,q676790b.pmhcjk.com
   - DOMAIN,qiao-cn.com
@@ -885,7 +882,6 @@ payload:
   - DOMAIN,wwis-dubc1-vip97.adobe.com
   - DOMAIN,wwis-dubc1-vip98.adobe.com
   - DOMAIN,wwis-dubc1-vip99.adobe.com
-  - DOMAIN,www-cdn.icloud.com.akadns.net
   - DOMAIN,www-google-analytics.l.google.com
   - DOMAIN,www-googletagmanager.l.google.com
   - DOMAIN,www.destinationurl.com
