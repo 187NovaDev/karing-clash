@@ -3153,7 +3153,6 @@ payload:
   - DOMAIN-SUFFIX,data.bilibili.com
   - DOMAIN-SUFFIX,data.chsmarttv.com
   - DOMAIN-SUFFIX,data.dev-notifications.future.smart.com
-  - DOMAIN-SUFFIX,data.flurry.com
   - DOMAIN-SUFFIX,data.game.xiaomi.com
   - DOMAIN-SUFFIX,data.hailuo.ai
   - DOMAIN-SUFFIX,data.hicloud.com
@@ -3330,6 +3329,7 @@ payload:
   - DOMAIN-SUFFIX,doubleclick.cn
   - DOMAIN-SUFFIX,doubleclick.com
   - DOMAIN-SUFFIX,doubleclick.ctfile.com
+  - DOMAIN-SUFFIX,doubleclick.ne.jp
   - DOMAIN-SUFFIX,doubleclick.net
   - DOMAIN-SUFFIX,doubleverify.com
   - DOMAIN-SUFFIX,doudouguo.com
