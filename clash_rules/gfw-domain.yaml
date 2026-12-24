@@ -43,13 +43,6 @@ payload:
   - DOMAIN,advk.vk.ru
   - DOMAIN,agb9r0ad.qllfkl.com
   - DOMAIN,agency-adv.ozon.ru
-  - DOMAIN,ai.google.dev
-  - DOMAIN,aicode.clients.google.com
-  - DOMAIN,aicode.clients6.google.com
-  - DOMAIN,alkalicore-pa.clients.google.com
-  - DOMAIN,alkalicore-pa.clients6.google.com
-  - DOMAIN,alkalimakersuite-pa.clients.google.com
-  - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,alt-r.my.com
   - DOMAIN,alt1-mtalk.google.com
   - DOMAIN,alt2-mtalk.google.com
@@ -57,8 +50,6 @@ payload:
   - DOMAIN,alt4-mtalk.google.com
   - DOMAIN,alt5-mtalk.google.com
   - DOMAIN,alt6-mtalk.google.com
-  - DOMAIN,alt7-mtalk.google.com
-  - DOMAIN,alt8-mtalk.google.com
   - DOMAIN,amc.yandex.ru
   - DOMAIN,an.mail.ru
   - DOMAIN,analytics-adv.ozon.ru
@@ -67,11 +58,7 @@ payload:
   - DOMAIN,analytics.mobile.yandex.net
   - DOMAIN,analytics.vk.ru
   - DOMAIN,analytics.wildberries.ru
-  - DOMAIN,android.googlesource.com
   - DOMAIN,angle.com.tw
-  - DOMAIN,antigravity-pa.googleapis.com
-  - DOMAIN,antigravity.googleapis.com
-  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,aod-dash-uk-live.akamaized.net
   - DOMAIN,aod-hls-uk-live.akamaized.net
   - DOMAIN,api-eu.carrotquest.app
@@ -93,9 +80,6 @@ payload:
   - DOMAIN,api.mindbox.ru
   - DOMAIN,api.viu.now.com
   - DOMAIN,apps5.oingo.com
-  - DOMAIN,appsgenaiserver-pa.clients.google.com
-  - DOMAIN,appsgenaiserver-pa.clients6.google.com
-  - DOMAIN,appsgenaiserver-pa.googleapis.com
   - DOMAIN,atv-ps.amazon.com
   - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,avail.googleflights.net
@@ -136,10 +120,7 @@ payload:
   - DOMAIN,clickserve.cc-dt.com
   - DOMAIN,clickserve.dartsearch.net
   - DOMAIN,clickserver.googleads.com
-  - DOMAIN,clients1.google.com
   - DOMAIN,clientservices.googleapis.com
-  - DOMAIN,cloudaicompanion.googleapis.com
-  - DOMAIN,cloudcode-pa.googleapis.com
   - DOMAIN,cn.widevine.com
   - DOMAIN,connectivitycheck.gstatic.com
   - DOMAIN,content.jwplatform.com
@@ -159,7 +140,6 @@ payload:
   - DOMAIN,d3196yreox78o9.cloudfront.net
   - DOMAIN,d349g9zuie06uo.cloudfront.net
   - DOMAIN,dai3fd1oh325y.cloudfront.net
-  - DOMAIN,daily-cloudcode-pa.googleapis.com
   - DOMAIN,dartsearch-cn.net
   - DOMAIN,databank.worldbank.org
   - DOMAIN,datarouter.apps.netherrealm.com
@@ -180,19 +160,8 @@ payload:
   - DOMAIN,f3b7q2p3.ssl.hwcdn.net
   - DOMAIN,faronics.kayako.com
   - DOMAIN,firebase-settings.crashlytics.com
-  - DOMAIN,firebase.googleapis.com
-  - DOMAIN,firebaseappcheck.googleapis.com
-  - DOMAIN,firebaseappdistribution.googleapis.com
-  - DOMAIN,firebaseapptesters.googleapis.com
-  - DOMAIN,firebasedynamiclinks-ipv4.googleapis.com
-  - DOMAIN,firebasedynamiclinks-ipv6.googleapis.com
-  - DOMAIN,firebasedynamiclinks.googleapis.com
-  - DOMAIN,firebaseinappmessaging.googleapis.com
-  - DOMAIN,firebaseinstallations.googleapis.com
   - DOMAIN,firebaselogging-pa.googleapis.com
   - DOMAIN,firebaselogging.googleapis.com
-  - DOMAIN,firebaseperusertopics-pa.googleapis.com
-  - DOMAIN,firebaseremoteconfig.googleapis.com
   - DOMAIN,firstsearch.oclc.org
   - DOMAIN,fontfiles.googleapis.com
   - DOMAIN,fonts.googleapis.com
@@ -203,8 +172,6 @@ payload:
   - DOMAIN,g3.gstatic.com
   - DOMAIN,gamer-cds.cdn.hinet.net
   - DOMAIN,gamer2-cds.cdn.hinet.net
-  - DOMAIN,geminiweb-pa.clients.google.com
-  - DOMAIN,geminiweb-pa.clients6.google.com
   - DOMAIN,github-api.arkoselabs.com
   - DOMAIN,gitlab-assets.oss-cn-hongkong.aliyuncs.com
   - DOMAIN,gog-cdn-lumen.secure2.footprint.net
@@ -256,10 +223,7 @@ payload:
   - DOMAIN,mc.yandex.net
   - DOMAIN,mc.yango.com
   - DOMAIN,medone-education.thieme.com
-  - DOMAIN,mtalk-dev.google.com
-  - DOMAIN,mtalk-staging.google.com
   - DOMAIN,mtalk.google.com
-  - DOMAIN,mtalk4.google.com
   - DOMAIN,muse.jhu.edu
   - DOMAIN,music.youtube.com
   - DOMAIN,mytvsuperlimited.hb.omtrdc.net
@@ -267,8 +231,6 @@ payload:
   - DOMAIN,nbbb1bb7.pmhcjk.com
   - DOMAIN,netflix.com.edgesuite.net
   - DOMAIN,new-adv.ozon.ru
-  - DOMAIN,notebooklm-pa.googleapis.com
-  - DOMAIN,notebooklm.googleapis.com
   - DOMAIN,np-edge.itunes.apple.com
   - DOMAIN,ntp.time.nl
   - DOMAIN,ntp.ufe.cz
@@ -301,16 +263,13 @@ payload:
   - DOMAIN,pixel.rustore.ru
   - DOMAIN,pixel.yandex.com
   - DOMAIN,pki-goog.l.google.com
-  - DOMAIN,pki.google.com
   - DOMAIN,play-edge.itunes.apple.com
   - DOMAIN,players.brightcove.net
-  - DOMAIN,preprod-publicca.googleapis.com
   - DOMAIN,prod-controlbe.floonet.goog
   - DOMAIN,prod-databe.floonet.goog
   - DOMAIN,prod.databe.floonet.goog
   - DOMAIN,prodvizhenie-adv.ozon.ru
   - DOMAIN,public-us-pingsx.api.clonoth.com
-  - DOMAIN,publicca.googleapis.com
   - DOMAIN,q676790b.pmhcjk.com
   - DOMAIN,qiao-cn.com
   - DOMAIN,qpx.googleflights.net
@@ -357,85 +316,8 @@ payload:
   - DOMAIN,rsshub2.asailor.org
   - DOMAIN,rt.services.visualstudio.com
   - DOMAIN,s3-ap-southeast-1.amazonaws.com
-  - DOMAIN,sa78gs.wpc.edgecastcdn.net
   - DOMAIN,safebrowsing-cache.google.com
   - DOMAIN,safebrowsing.googleapis.com
-  - DOMAIN,scholar.google.ae
-  - DOMAIN,scholar.google.at
-  - DOMAIN,scholar.google.be
-  - DOMAIN,scholar.google.bg
-  - DOMAIN,scholar.google.ca
-  - DOMAIN,scholar.google.cat
-  - DOMAIN,scholar.google.ch
-  - DOMAIN,scholar.google.cl
-  - DOMAIN,scholar.google.cn
-  - DOMAIN,scholar.google.co.cr
-  - DOMAIN,scholar.google.co.id
-  - DOMAIN,scholar.google.co.il
-  - DOMAIN,scholar.google.co.in
-  - DOMAIN,scholar.google.co.jp
-  - DOMAIN,scholar.google.co.kr
-  - DOMAIN,scholar.google.co.nz
-  - DOMAIN,scholar.google.co.th
-  - DOMAIN,scholar.google.co.uk
-  - DOMAIN,scholar.google.co.ve
-  - DOMAIN,scholar.google.co.za
-  - DOMAIN,scholar.google.com
-  - DOMAIN,scholar.google.com.ar
-  - DOMAIN,scholar.google.com.au
-  - DOMAIN,scholar.google.com.bo
-  - DOMAIN,scholar.google.com.br
-  - DOMAIN,scholar.google.com.co
-  - DOMAIN,scholar.google.com.cu
-  - DOMAIN,scholar.google.com.do
-  - DOMAIN,scholar.google.com.ec
-  - DOMAIN,scholar.google.com.eg
-  - DOMAIN,scholar.google.com.gt
-  - DOMAIN,scholar.google.com.hk
-  - DOMAIN,scholar.google.com.ly
-  - DOMAIN,scholar.google.com.mx
-  - DOMAIN,scholar.google.com.my
-  - DOMAIN,scholar.google.com.ni
-  - DOMAIN,scholar.google.com.pa
-  - DOMAIN,scholar.google.com.pe
-  - DOMAIN,scholar.google.com.ph
-  - DOMAIN,scholar.google.com.pk
-  - DOMAIN,scholar.google.com.pr
-  - DOMAIN,scholar.google.com.py
-  - DOMAIN,scholar.google.com.sg
-  - DOMAIN,scholar.google.com.sv
-  - DOMAIN,scholar.google.com.tr
-  - DOMAIN,scholar.google.com.tw
-  - DOMAIN,scholar.google.com.ua
-  - DOMAIN,scholar.google.com.uy
-  - DOMAIN,scholar.google.com.vn
-  - DOMAIN,scholar.google.cz
-  - DOMAIN,scholar.google.de
-  - DOMAIN,scholar.google.dk
-  - DOMAIN,scholar.google.es
-  - DOMAIN,scholar.google.fi
-  - DOMAIN,scholar.google.fr
-  - DOMAIN,scholar.google.gr
-  - DOMAIN,scholar.google.hn
-  - DOMAIN,scholar.google.hr
-  - DOMAIN,scholar.google.hu
-  - DOMAIN,scholar.google.is
-  - DOMAIN,scholar.google.it
-  - DOMAIN,scholar.google.li
-  - DOMAIN,scholar.google.lt
-  - DOMAIN,scholar.google.lu
-  - DOMAIN,scholar.google.lv
-  - DOMAIN,scholar.google.nl
-  - DOMAIN,scholar.google.no
-  - DOMAIN,scholar.google.pl
-  - DOMAIN,scholar.google.pt
-  - DOMAIN,scholar.google.ro
-  - DOMAIN,scholar.google.ru
-  - DOMAIN,scholar.google.se
-  - DOMAIN,scholar.google.si
-  - DOMAIN,scholar.google.sk
-  - DOMAIN,scholar.googleusercontent.com
-  - DOMAIN,scholar.l.google.com
   - DOMAIN,sentry-ng.g.smailru.net
   - DOMAIN,sentry.dev-my.com
   - DOMAIN,sentry.dev-my.games
@@ -449,7 +331,6 @@ payload:
   - DOMAIN,sentry.viqeo.tv
   - DOMAIN,sentry.wb.ru
   - DOMAIN,service.urchin.com
-  - DOMAIN,sni1dcb6gl.wpc.edgecastcdn.net
   - DOMAIN,srch-telemeter10.g.smailru.net
   - DOMAIN,ssl-google-analytics.l.google.com
   - DOMAIN,ssl.gstatic.com
@@ -487,8 +368,6 @@ payload:
   - DOMAIN,vsmarketplacebadge.apphb.com
   - DOMAIN,wear.googleapis.com
   - DOMAIN,web-analytics.wildberries.ru
-  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
-  - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN,whiteline.mail.ru
   - DOMAIN,widgets.stripst.com
   - DOMAIN,wrds-www.wharton.upenn.edu
@@ -511,7 +390,6 @@ payload:
   - DOMAIN,yangzhi.app
   - DOMAIN,youtubei.googleapis.com
   - DOMAIN,yt3.ggpht.com
-  - DOMAIN,yt3.googleusercontent.com
   - DOMAIN,zftksc.cdn-settings.appsflyersdk.com
   - DOMAIN,zftksc.launches.appsflyersdk.com
   - DOMAIN-SUFFIX,*2.bahamut.com.tw
@@ -1128,6 +1006,7 @@ payload:
   - DOMAIN-SUFFIX,a-msedge.net
   - DOMAIN-SUFFIX,a-normal-day.com
   - DOMAIN-SUFFIX,a-teenz.com
+  - DOMAIN-SUFFIX,a.mts.ru
   - DOMAIN-SUFFIX,a0pple.net
   - DOMAIN-SUFFIX,a1av.xyz
   - DOMAIN-SUFFIX,a248.e.akamai.net
@@ -1267,6 +1146,8 @@ payload:
   - DOMAIN-SUFFIX,activpn.com
   - DOMAIN-SUFFIX,actualidad-rt.com
   - DOMAIN-SUFFIX,aculo.us
+  - DOMAIN-SUFFIX,ad.games.dmm.com
+  - DOMAIN-SUFFIX,ad.mail.ru
   - DOMAIN-SUFFIX,ad69.com
   - DOMAIN-SUFFIX,adam.jp
   - DOMAIN-SUFFIX,adanaatikhaber.com
@@ -1287,6 +1168,7 @@ payload:
   - DOMAIN-SUFFIX,addyoutube.com
   - DOMAIN-SUFFIX,adelaidenow.com.au
   - DOMAIN-SUFFIX,adfox.ru
+  - DOMAIN-SUFFIX,adfox.yandex.ru
   - DOMAIN-SUFFIX,adgoogle.net
   - DOMAIN-SUFFIX,adguard-dns.com
   - DOMAIN-SUFFIX,adguard-dns.io
@@ -1438,8 +1320,14 @@ payload:
   - DOMAIN-SUFFIX,adpl.org.hk
   - DOMAIN-SUFFIX,adporn.cc
   - DOMAIN-SUFFIX,adpornu.xyz
+  - DOMAIN-SUFFIX,ads-api.duolingo.com
   - DOMAIN-SUFFIX,ads-pixiv.net
   - DOMAIN-SUFFIX,ads-twitter.com
+  - DOMAIN-SUFFIX,ads.sber.ru
+  - DOMAIN-SUFFIX,ads.viqeo.tv
+  - DOMAIN-SUFFIX,ads.yahoo.com
+  - DOMAIN-SUFFIX,ads.yandex
+  - DOMAIN-SUFFIX,ads.yandex.ru
   - DOMAIN-SUFFIX,ads.youtube.com
   - DOMAIN-SUFFIX,adsadvisor.io
   - DOMAIN-SUFFIX,adsense.com
@@ -1517,6 +1405,9 @@ payload:
   - DOMAIN-SUFFIX,adultvideodump.com
   - DOMAIN-SUFFIX,adultvideotop.com
   - DOMAIN-SUFFIX,adultvirtualworlds.net
+  - DOMAIN-SUFFIX,adv.vk.com
+  - DOMAIN-SUFFIX,adv.yandex.com
+  - DOMAIN-SUFFIX,adv.yandex.ru
   - DOMAIN-SUFFIX,advancediddetection.com
   - DOMAIN-SUFFIX,advanscene.com
   - DOMAIN-SUFFIX,adventofcode.com
@@ -1524,6 +1415,8 @@ payload:
   - DOMAIN-SUFFIX,advertfan.com
   - DOMAIN-SUFFIX,advertisercommunity.com
   - DOMAIN-SUFFIX,advertiserscommunity.com
+  - DOMAIN-SUFFIX,advertising.adobe.com
+  - DOMAIN-SUFFIX,advertising.apple.com
   - DOMAIN-SUFFIX,adwords-community.com
   - DOMAIN-SUFFIX,adwords.com
   - DOMAIN-SUFFIX,adwordsexpress.com
@@ -2027,6 +1920,7 @@ payload:
   - DOMAIN-SUFFIX,alpherafs.in
   - DOMAIN-SUFFIX,alpherafs.my
   - DOMAIN-SUFFIX,alpinelinux.org
+  - DOMAIN-SUFFIX,alt-ad.mail.ru
   - DOMAIN-SUFFIX,alt.com
   - DOMAIN-SUFFIX,altera.co.jp
   - DOMAIN-SUFFIX,altera.com
@@ -2220,6 +2114,7 @@ payload:
   - DOMAIN-SUFFIX,amzndns.net
   - DOMAIN-SUFFIX,amzndns.org
   - DOMAIN-SUFFIX,amznl.com
+  - DOMAIN-SUFFIX,an.yandex.ru
   - DOMAIN-SUFFIX,anacams.com
   - DOMAIN-SUFFIX,anaconda.cloud
   - DOMAIN-SUFFIX,anaconda.com
@@ -2243,6 +2138,11 @@ payload:
   - DOMAIN-SUFFIX,analtime.org
   - DOMAIN-SUFFIX,analvids.com
   - DOMAIN-SUFFIX,analytics-alv.google.com
+  - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+  - DOMAIN-SUFFIX,analytics.facebook.com
+  - DOMAIN-SUFFIX,analytics.tiktok.com
+  - DOMAIN-SUFFIX,analytics.vk.com
+  - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
   - DOMAIN-SUFFIX,analytictech.com
   - DOMAIN-SUFFIX,anandtech.com
   - DOMAIN-SUFFIX,anatomy.tv
@@ -2373,6 +2273,7 @@ payload:
   - DOMAIN-SUFFIX,apat1989.org
   - DOMAIN-SUFFIX,apexlegends.com
   - DOMAIN-SUFFIX,apexprint.com.hk
+  - DOMAIN-SUFFIX,api-adservices.apple.com
   - DOMAIN-SUFFIX,api-extractor.com
   - DOMAIN-SUFFIX,api-secure.recaptcha.net
   - DOMAIN-SUFFIX,api-verify.recaptcha.net
@@ -2760,9 +2661,12 @@ payload:
   - DOMAIN-SUFFIX,applw.com
   - DOMAIN-SUFFIX,appmedia.jp
   - DOMAIN-SUFFIX,appmediagroup.com
+  - DOMAIN-SUFFIX,appmetrica.yandex.com
+  - DOMAIN-SUFFIX,appmetrica.yandex.net
+  - DOMAIN-SUFFIX,appmetrica.yandex.ru
+  - DOMAIN-SUFFIX,appmetrica.yango.com
   - DOMAIN-SUFFIX,approvedusedbmw.com
   - DOMAIN-SUFFIX,apps.evozi.com
-  - DOMAIN-SUFFIX,apps5.oingo.com
   - DOMAIN-SUFFIX,appshopper.com
   - DOMAIN-SUFFIX,appsmail.ru
   - DOMAIN-SUFFIX,appsocks.net
@@ -3212,7 +3116,6 @@ payload:
   - DOMAIN-SUFFIX,av6k.com
   - DOMAIN-SUFFIX,av6k.vip
   - DOMAIN-SUFFIX,avaaz.org
-  - DOMAIN-SUFFIX,avail.googleflights.net
   - DOMAIN-SUFFIX,avangard.ru
   - DOMAIN-SUFFIX,avast.com
   - DOMAIN-SUFFIX,avatara.com
@@ -5163,6 +5066,7 @@ payload:
   - DOMAIN-SUFFIX,brookings.edu
   - DOMAIN-SUFFIX,brotli.org
   - DOMAIN-SUFFIX,brourou.com
+  - DOMAIN-SUFFIX,browser.events.data.msn.com
   - DOMAIN-SUFFIX,browser.kagi.com
   - DOMAIN-SUFFIX,browser.run
   - DOMAIN-SUFFIX,browserleaks.com
@@ -5172,6 +5076,7 @@ payload:
   - DOMAIN-SUFFIX,brutaltgp.com
   - DOMAIN-SUFFIX,bs-adreview.com
   - DOMAIN-SUFFIX,bs-awh.ne.jp
+  - DOMAIN-SUFFIX,bs.yandex.ru
   - DOMAIN-SUFFIX,bsappapi.cc
   - DOMAIN-SUFFIX,bsappapi.com
   - DOMAIN-SUFFIX,bscdnweb.com
@@ -5397,6 +5302,7 @@ payload:
   - DOMAIN-SUFFIX,cadmep.com
   - DOMAIN-SUFFIX,cadoverlay.com
   - DOMAIN-SUFFIX,cadren.com
+  - DOMAIN-SUFFIX,cafe.github.com
   - DOMAIN-SUFFIX,cafr.ca
   - DOMAIN-SUFFIX,cai21.xyz
   - DOMAIN-SUFFIX,caice.com
@@ -5749,6 +5655,7 @@ payload:
   - DOMAIN-SUFFIX,cdnvideohub.com
   - DOMAIN-SUFFIX,cdnxxx-proxy.co
   - DOMAIN-SUFFIX,cdnxxx-proxy.xyz
+  - DOMAIN-SUFFIX,cdp.cloud.unity3d.com
   - DOMAIN-SUFFIX,cdp1998.org
   - DOMAIN-SUFFIX,cdp2006.org
   - DOMAIN-SUFFIX,cdpeu.org
@@ -6178,6 +6085,7 @@ payload:
   - DOMAIN-SUFFIX,claudeusercontent.com
   - DOMAIN-SUFFIX,clawhub.ai
   - DOMAIN-SUFFIX,clck.ru
+  - DOMAIN-SUFFIX,clck.yandex.ru
   - DOMAIN-SUFFIX,clco.cc
   - DOMAIN-SUFFIX,cldr.unicode.org
   - DOMAIN-SUFFIX,clearasil.us
@@ -6188,7 +6096,7 @@ payload:
   - DOMAIN-SUFFIX,click-sec.com
   - DOMAIN-SUFFIX,click-url.com
   - DOMAIN-SUFFIX,clickedu.co.uk
-  - DOMAIN-SUFFIX,clickserve.cc-dt.com
+  - DOMAIN-SUFFIX,clickstream.sberbank.ru
   - DOMAIN-SUFFIX,climate-server.com
   - DOMAIN-SUFFIX,cline.bot
   - DOMAIN-SUFFIX,clinica-tibet.ru
@@ -6412,6 +6320,8 @@ payload:
   - DOMAIN-SUFFIX,collection-3d.com
   - DOMAIN-SUFFIX,collectionofbestporn.com
   - DOMAIN-SUFFIX,collective99.com
+  - DOMAIN-SUFFIX,collector.github.com
+  - DOMAIN-SUFFIX,collector.xhamster.com
   - DOMAIN-SUFFIX,colleee.net
   - DOMAIN-SUFFIX,collegejournal.com
   - DOMAIN-SUFFIX,collegepornonly.com
@@ -6471,6 +6381,7 @@ payload:
   - DOMAIN-SUFFIX,conair.me
   - DOMAIN-SUFFIX,conan.xxx
   - DOMAIN-SUFFIX,conda.io
+  - DOMAIN-SUFFIX,config.uca.cloud.unity3d.com
   - DOMAIN-SUFFIX,connaissancesfinancierespratiques.ca
   - DOMAIN-SUFFIX,connect-in-canada.com
   - DOMAIN-SUFFIX,connect.facebook.net
@@ -6565,6 +6476,7 @@ payload:
   - DOMAIN-SUFFIX,cotweet.com
   - DOMAIN-SUFFIX,cougarsexmovies.com
   - DOMAIN-SUFFIX,counter.social
+  - DOMAIN-SUFFIX,counter.yandex.ru
   - DOMAIN-SUFFIX,coupang.com
   - DOMAIN-SUFFIX,coupangcdn.com
   - DOMAIN-SUFFIX,couplecam.co.uk
@@ -6893,7 +6805,6 @@ payload:
   - DOMAIN-SUFFIX,dart.dev
   - DOMAIN-SUFFIX,dartlang.org
   - DOMAIN-SUFFIX,dartpad.dev
-  - DOMAIN-SUFFIX,dartsearch-cn.net
   - DOMAIN-SUFFIX,dartsearch.net
   - DOMAIN-SUFFIX,darwindimensions.com
   - DOMAIN-SUFFIX,darwinsource.com
@@ -6913,6 +6824,7 @@ payload:
   - DOMAIN-SUFFIX,data-tscbank.ru
   - DOMAIN-SUFFIX,data-vocabulary.org
   - DOMAIN-SUFFIX,data.com
+  - DOMAIN-SUFFIX,data.microsoft.com
   - DOMAIN-SUFFIX,data18.com
   - DOMAIN-SUFFIX,databank.ru
   - DOMAIN-SUFFIX,datacloudmy.com
@@ -8074,6 +7986,7 @@ payload:
   - DOMAIN-SUFFIX,e-szigno.hu
   - DOMAIN-SUFFIX,e-tugra.com
   - DOMAIN-SUFFIX,e-zone.com.hk
+  - DOMAIN-SUFFIX,e.mindbox.ru
   - DOMAIN-SUFFIX,e123.hk
   - DOMAIN-SUFFIX,e5.sk
   - DOMAIN-SUFFIX,e53w.com
@@ -10259,6 +10172,7 @@ payload:
   - DOMAIN-SUFFIX,g.cn
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,g.dev
+  - DOMAIN-SUFFIX,g.mindbox.ru
   - DOMAIN-SUFFIX,g.page
   - DOMAIN-SUFFIX,g0v.social
   - DOMAIN-SUFFIX,g1.com.br
@@ -10466,6 +10380,7 @@ payload:
   - DOMAIN-SUFFIX,gemfire.net
   - DOMAIN-SUFFIX,gemfury.com
   - DOMAIN-SUFFIX,gemini.com
+  - DOMAIN-SUFFIX,gemini.yahoo.com
   - DOMAIN-SUFFIX,gemma.ai
   - DOMAIN-SUFFIX,gen.lib.rus.ec
   - DOMAIN-SUFFIX,genbank.ru
@@ -10871,7 +10786,6 @@ payload:
   - DOMAIN-SUFFIX,gongkou-cc.sbs
   - DOMAIN-SUFFIX,gonglchuangl.net
   - DOMAIN-SUFFIX,gongm.in
-  - DOMAIN-SUFFIX,gongyichuangyi.net
   - DOMAIN-SUFFIX,gonike.com
   - DOMAIN-SUFFIX,gonzo-movies.com
   - DOMAIN-SUFFIX,gonzo.com
@@ -11117,10 +11031,8 @@ payload:
   - DOMAIN-SUFFIX,googleadservices.com
   - DOMAIN-SUFFIX,googleadsserving.cn
   - DOMAIN-SUFFIX,googleanalytics.com
-  - DOMAIN-SUFFIX,googleapis-cn.com
   - DOMAIN-SUFFIX,googleapis.cn
   - DOMAIN-SUFFIX,googleapis.com
-  - DOMAIN-SUFFIX,googleapps-cn.com
   - DOMAIN-SUFFIX,googleapps.com
   - DOMAIN-SUFFIX,googlearth.com
   - DOMAIN-SUFFIX,googleartproject.com
@@ -11142,7 +11054,6 @@ payload:
   - DOMAIN-SUFFIX,googlefiber.com
   - DOMAIN-SUFFIX,googlefiber.net
   - DOMAIN-SUFFIX,googlefinland.com
-  - DOMAIN-SUFFIX,googleflights-cn.net
   - DOMAIN-SUFFIX,googlegroups.com
   - DOMAIN-SUFFIX,googlehosted.com
   - DOMAIN-SUFFIX,googleideas.com
@@ -11250,6 +11161,8 @@ payload:
   - DOMAIN-SUFFIX,grannylovesyoungcock.com
   - DOMAIN-SUFFIX,grannytube.net
   - DOMAIN-SUFFIX,granulate.io
+  - DOMAIN-SUFFIX,graph-fallback.instagram.com
+  - DOMAIN-SUFFIX,graph.instagram.com
   - DOMAIN-SUFFIX,graph.org
   - DOMAIN-SUFFIX,grapheneos.app
   - DOMAIN-SUFFIX,grapheneos.ca
@@ -11319,13 +11232,11 @@ payload:
   - DOMAIN-SUFFIX,gslink.us
   - DOMAIN-SUFFIX,gsp.target.com
   - DOMAIN-SUFFIX,gsrc.io
-  - DOMAIN-SUFFIX,gstatic-cn.com
   - DOMAIN-SUFFIX,gstatic.cn
   - DOMAIN-SUFFIX,gstatic.com
   - DOMAIN-SUFFIX,gstaticcnapps.cn
   - DOMAIN-SUFFIX,gsuite.com
   - DOMAIN-SUFFIX,gt536.top
-  - DOMAIN-SUFFIX,gtm.oasisfeng.com
   - DOMAIN-SUFFIX,gtricks.com
   - DOMAIN-SUFFIX,gtv.org
   - DOMAIN-SUFFIX,gtv1.org
@@ -11907,7 +11818,6 @@ payload:
   - DOMAIN-SUFFIX,hjb7e9.top
   - DOMAIN-SUFFIX,hjholdings.jp
   - DOMAIN-SUFFIX,hk-pub.com
-  - DOMAIN-SUFFIX,hk.chinamobile.com
   - DOMAIN-SUFFIX,hk.gradconnection.com
   - DOMAIN-SUFFIX,hk.jiepang.com
   - DOMAIN-SUFFIX,hk01.com
@@ -12527,6 +12437,9 @@ payload:
   - DOMAIN-SUFFIX,i818hk.com
   - DOMAIN-SUFFIX,i91dz.com
   - DOMAIN-SUFFIX,iaablog.com
+  - DOMAIN-SUFFIX,iad.apple.com
+  - DOMAIN-SUFFIX,iads.unity3d.com
+  - DOMAIN-SUFFIX,iadsdk.apple.com
   - DOMAIN-SUFFIX,iafd.com
   - DOMAIN-SUFFIX,iam.soy
   - DOMAIN-SUFFIX,iamakamai.com
@@ -12987,6 +12900,7 @@ payload:
   - DOMAIN-SUFFIX,imtintl.com
   - DOMAIN-SUFFIX,imzog.com
   - DOMAIN-SUFFIX,in-bank.ru
+  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
   - DOMAIN-SUFFIX,inaporn.com
   - DOMAIN-SUFFIX,inasian.club
   - DOMAIN-SUFFIX,inbox.ru
@@ -13092,6 +13006,7 @@ payload:
   - DOMAIN-SUFFIX,insiderintelligence.com
   - DOMAIN-SUFFIX,insidevoa.com
   - DOMAIN-SUFFIX,insight.tech
+  - DOMAIN-SUFFIX,insights-collector.gog.com
   - DOMAIN-SUFFIX,instaadder.com
   - DOMAIN-SUFFIX,instabang.com
   - DOMAIN-SUFFIX,instachecker.com
@@ -14940,6 +14855,8 @@ payload:
   - DOMAIN-SUFFIX,localxlist.org
   - DOMAIN-SUFFIX,lockestek.com
   - DOMAIN-SUFFIX,lockobank.ru
+  - DOMAIN-SUFFIX,log-upload-os.hoyoverse.com
+  - DOMAIN-SUFFIX,log.dzen.ru
   - DOMAIN-SUFFIX,log.rw
   - DOMAIN-SUFFIX,logi.com
   - DOMAIN-SUFFIX,logicool.co.jp
@@ -15741,6 +15658,11 @@ payload:
   - DOMAIN-SUFFIX,meteorshowersonline.com
   - DOMAIN-SUFFIX,meteum.ai
   - DOMAIN-SUFFIX,metib.ru
+  - DOMAIN-SUFFIX,metrics.duolingo.com
+  - DOMAIN-SUFFIX,metrics.viqeo.tv
+  - DOMAIN-SUFFIX,metrika.yandex.com
+  - DOMAIN-SUFFIX,metrika.yandex.net
+  - DOMAIN-SUFFIX,metrika.yandex.ru
   - DOMAIN-SUFFIX,metro.co.uk
   - DOMAIN-SUFFIX,metro.taipei
   - DOMAIN-SUFFIX,metrolife.ca
@@ -16660,6 +16582,9 @@ payload:
   - DOMAIN-SUFFIX,mrtweet.com
   - DOMAIN-SUFFIX,mrvideosdesexo.xxx
   - DOMAIN-SUFFIX,ms-studiosmedia.com
+  - DOMAIN-SUFFIX,ms.dzen.ru
+  - DOMAIN-SUFFIX,ms.vk.com
+  - DOMAIN-SUFFIX,ms.vk.ru
   - DOMAIN-SUFFIX,ms365surfaceoffer.com
   - DOMAIN-SUFFIX,ms4dre.com
   - DOMAIN-SUFFIX,msa-it.org
@@ -17989,6 +17914,7 @@ payload:
   - DOMAIN-SUFFIX,oath.com
   - DOMAIN-SUFFIX,oauthz.com
   - DOMAIN-SUFFIX,objectarx.com
+  - DOMAIN-SUFFIX,obs.mts.ru
   - DOMAIN-SUFFIX,observable.net
   - DOMAIN-SUFFIX,obsrvbl.com
   - DOMAIN-SUFFIX,obutsumania.com
@@ -18851,6 +18777,8 @@ payload:
   - DOMAIN-SUFFIX,peoplenews.tw
   - DOMAIN-SUFFIX,peopo.org
   - DOMAIN-SUFFIX,pepabo.com
+  - DOMAIN-SUFFIX,perf-events.cloud.unity3d.com
+  - DOMAIN-SUFFIX,perf.cloud.unity3d.com
   - DOMAIN-SUFFIX,perfect-privacy.com
   - DOMAIN-SUFFIX,perfectgirls.net
   - DOMAIN-SUFFIX,perfectgonzo.com
@@ -19030,6 +18958,7 @@ payload:
   - DOMAIN-SUFFIX,pixapp.net
   - DOMAIN-SUFFIX,pixar.com
   - DOMAIN-SUFFIX,pixate.com
+  - DOMAIN-SUFFIX,pixel.facebook.com
   - DOMAIN-SUFFIX,pixeldrain.com
   - DOMAIN-SUFFIX,pixelqi.com
   - DOMAIN-SUFFIX,pixfs.net
@@ -19634,6 +19563,7 @@ payload:
   - DOMAIN-SUFFIX,prayforchina.net
   - DOMAIN-SUFFIX,prcleader.org
   - DOMAIN-SUFFIX,prcm.jp
+  - DOMAIN-SUFFIX,prd-lender.cdp.internal.unity3d.com
   - DOMAIN-SUFFIX,pre-bmwgroup.jobs
   - DOMAIN-SUFFIX,predb.me
   - DOMAIN-SUFFIX,predictivetechnologies.com
@@ -19913,7 +19843,6 @@ payload:
   - DOMAIN-SUFFIX,qiangwaikan.com
   - DOMAIN-SUFFIX,qiangyou.org
   - DOMAIN-SUFFIX,qianmo.tw
-  - DOMAIN-SUFFIX,qiao-cn.com
   - DOMAIN-SUFFIX,qinav.com
   - DOMAIN-SUFFIX,qingse.one
   - DOMAIN-SUFFIX,qise100.com
@@ -19937,7 +19866,6 @@ payload:
   - DOMAIN-SUFFIX,qorno.com
   - DOMAIN-SUFFIX,qporno.xxx
   - DOMAIN-SUFFIX,qprize.com
-  - DOMAIN-SUFFIX,qpx.googleflights.net
   - DOMAIN-SUFFIX,qq.co.za
   - DOMAIN-SUFFIX,qq33qq.com
   - DOMAIN-SUFFIX,qqbs.asia
@@ -20031,6 +19959,7 @@ payload:
   - DOMAIN-SUFFIX,qzav.tv
   - DOMAIN-SUFFIX,r-pool.net
   - DOMAIN-SUFFIX,r-project.org
+  - DOMAIN-SUFFIX,r.mail.ru
   - DOMAIN-SUFFIX,r0.ru
   - DOMAIN-SUFFIX,r01.ru
   - DOMAIN-SUFFIX,r10s.com
@@ -20049,6 +19978,7 @@ payload:
   - DOMAIN-SUFFIX,rabbitsreviews.com
   - DOMAIN-SUFFIX,rabota.by
   - DOMAIN-SUFFIX,racked.com
+  - DOMAIN-SUFFIX,radar.imgsmail.ru
   - DOMAIN-SUFFIX,radeon.com
   - DOMAIN-SUFFIX,radgametools.com
   - DOMAIN-SUFFIX,radian6.com
@@ -20259,8 +20189,6 @@ payload:
   - DOMAIN-SUFFIX,rebates.jp
   - DOMAIN-SUFFIX,rebirth-fy.com
   - DOMAIN-SUFFIX,rebrandly.com
-  - DOMAIN-SUFFIX,recaptcha-cn.net
-  - DOMAIN-SUFFIX,recaptcha.net
   - DOMAIN-SUFFIX,recelebrity.com
   - DOMAIN-SUFFIX,reckitt.net
   - DOMAIN-SUFFIX,reckittbenckiser.com
@@ -20332,6 +20260,7 @@ payload:
   - DOMAIN-SUFFIX,registerhulu.com
   - DOMAIN-SUFFIX,registeridm.com
   - DOMAIN-SUFFIX,reiporno.com
+  - DOMAIN-SUFFIX,relap.mail.ru
   - DOMAIN-SUFFIX,relateiq.com
   - DOMAIN-SUFFIX,relay.firefox.com
   - DOMAIN-SUFFIX,religionnews.com
@@ -20719,6 +20648,7 @@ payload:
   - DOMAIN-SUFFIX,s-nbcnews.com
   - DOMAIN-SUFFIX,s-rewards.hk
   - DOMAIN-SUFFIX,s-xoom.com
+  - DOMAIN-SUFFIX,s.mindbox.ru
   - DOMAIN-SUFFIX,s.team
   - DOMAIN-SUFFIX,s.yimg.com
   - DOMAIN-SUFFIX,s1s1s1.com
@@ -22484,7 +22414,6 @@ payload:
   - DOMAIN-SUFFIX,supersexeamateur.com
   - DOMAIN-SUFFIX,supersrv.de
   - DOMAIN-SUFFIX,superstation.com.tw
-  - DOMAIN-SUFFIX,supertop.co
   - DOMAIN-SUFFIX,superuser.com
   - DOMAIN-SUFFIX,supervpn.net
   - DOMAIN-SUFFIX,superzooi.com
@@ -22732,6 +22661,8 @@ payload:
   - DOMAIN-SUFFIX,tardigrade.io
   - DOMAIN-SUFFIX,target
   - DOMAIN-SUFFIX,target.com
+  - DOMAIN-SUFFIX,target.my.com
+  - DOMAIN-SUFFIX,target.vk.ru
   - DOMAIN-SUFFIX,targetimg1.com
   - DOMAIN-SUFFIX,tarkov.com
   - DOMAIN-SUFFIX,tarr.uspto.gov
@@ -22856,6 +22787,7 @@ payload:
   - DOMAIN-SUFFIX,telegramdownload.com
   - DOMAIN-SUFFIX,telekom.com
   - DOMAIN-SUFFIX,telekom.de
+  - DOMAIN-SUFFIX,telemetry.microsoft.com
   - DOMAIN-SUFFIX,telemundo.com
   - DOMAIN-SUFFIX,telerik.com
   - DOMAIN-SUFFIX,telesco.pe
@@ -23252,7 +23184,10 @@ payload:
   - DOMAIN-SUFFIX,tiktok.com
   - DOMAIN-SUFFIX,tiktokcdn-eu.com
   - DOMAIN-SUFFIX,tiktokcdn-us.com
+  - DOMAIN-SUFFIX,tiktokcdn-us.com.edgesuite.net
   - DOMAIN-SUFFIX,tiktokcdn.com
+  - DOMAIN-SUFFIX,tiktokcdn.com.akamaized.net
+  - DOMAIN-SUFFIX,tiktokcdn.com.edgesuite.net
   - DOMAIN-SUFFIX,tiktokd.net
   - DOMAIN-SUFFIX,tiktokd.org
   - DOMAIN-SUFFIX,tiktokeu-cdn.com
@@ -23262,6 +23197,8 @@ payload:
   - DOMAIN-SUFFIX,tiktokshop.com
   - DOMAIN-SUFFIX,tiktokstaticb.com
   - DOMAIN-SUFFIX,tiktokv.com
+  - DOMAIN-SUFFIX,tiktokv.com.edgekey.net
+  - DOMAIN-SUFFIX,tiktokv.com.edgesuite.net
   - DOMAIN-SUFFIX,tiktokv.eu
   - DOMAIN-SUFFIX,tiktokv.us
   - DOMAIN-SUFFIX,tiktokvapp.com
@@ -23393,6 +23330,7 @@ payload:
   - DOMAIN-SUFFIX,toomadporn.pro
   - DOMAIN-SUFFIX,toon-3d.com
   - DOMAIN-SUFFIX,toonsexblog.com
+  - DOMAIN-SUFFIX,top-fwz1.mail.ru
   - DOMAIN-SUFFIX,top.tv
   - DOMAIN-SUFFIX,top100nl.net
   - DOMAIN-SUFFIX,top100sexgames.com
@@ -23492,7 +23430,9 @@ payload:
   - DOMAIN-SUFFIX,tr.com
   - DOMAIN-SUFFIX,trace-flow.ru
   - DOMAIN-SUFFIX,tracfone.com
+  - DOMAIN-SUFFIX,tracker-api.my.com
   - DOMAIN-SUFFIX,tracker.gg
+  - DOMAIN-SUFFIX,tracker.my.com
   - DOMAIN-SUFFIX,tracker.network
   - DOMAIN-SUFFIX,tracking-location.com
   - DOMAIN-SUFFIX,tradeup.com
@@ -24036,6 +23976,7 @@ payload:
   - DOMAIN-SUFFIX,united.ru
   - DOMAIN-SUFFIX,unity.com
   - DOMAIN-SUFFIX,unity3d.com
+  - DOMAIN-SUFFIX,unityads.unity3d.com
   - DOMAIN-SUFFIX,universalbeijingresort.com
   - DOMAIN-SUFFIX,universalhorrorunleashed.com
   - DOMAIN-SUFFIX,universalkidsresort.com
@@ -25834,7 +25775,6 @@ payload:
   - DOMAIN-SUFFIX,www.aolnews.com
   - DOMAIN-SUFFIX,www.bing.com
   - DOMAIN-SUFFIX,www.cmoinc.org
-  - DOMAIN-SUFFIX,www.destinationurl.com
   - DOMAIN-SUFFIX,www.eastturkistan.net
   - DOMAIN-SUFFIX,www.gmiddle.com
   - DOMAIN-SUFFIX,www.gmiddle.net
@@ -25847,7 +25787,6 @@ payload:
   - DOMAIN-SUFFIX,www.msn.com
   - DOMAIN-SUFFIX,www.oxid.it
   - DOMAIN-SUFFIX,www.powerpointninja.com
-  - DOMAIN-SUFFIX,www.pxcc.com
   - DOMAIN-SUFFIX,www.s4miniarchive.com
   - DOMAIN-SUFFIX,www.sb
   - DOMAIN-SUFFIX,www.shadowsocks.com
@@ -27097,6 +27036,7 @@ payload:
   - DOMAIN-SUFFIX,ysav184.xyz
   - DOMAIN-SUFFIX,ysg-link.sbs
   - DOMAIN-SUFFIX,yskg-ber.buzz
+  - DOMAIN-SUFFIX,ysm.yahoo.com
   - DOMAIN-SUFFIX,ysporn.com
   - DOMAIN-SUFFIX,ysx-mm.com
   - DOMAIN-SUFFIX,yt.be
