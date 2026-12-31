@@ -1606,6 +1606,7 @@ payload:
   - DOMAIN-SUFFIX,adsame.com
   - DOMAIN-SUFFIX,adsapi.manhuaren.com
   - DOMAIN-SUFFIX,adsapi.togothermany.cn
+  - DOMAIN-SUFFIX,adsbygoogle.com
   - DOMAIN-SUFFIX,adsc.wasu.tv
   - DOMAIN-SUFFIX,adscdn.baidu.com
   - DOMAIN-SUFFIX,adscfg.togothermany.cn
